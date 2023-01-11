@@ -4,7 +4,7 @@
 
 ### Important links
 [Readathon App](https://diana.jware-virtual.com:8443/)\
-[Swagger Documentation](https://diana.jware-virtual.com:8443/swag)\
+[Swagger Documentation](https://diana.jware-virtual.com:8443/swag)
 
 ### Progress track
 
@@ -14,7 +14,7 @@
 - Books now have multiple-choice questions (with a single correct answer)
 - Created a user model
 - Eligibility check now available
-- JSON Web Tokens (JWT) - tutorial: https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs
+- JSON Web Tokens (JWT) - [tutorial](https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs)
 - User profile updated with each successful quiz
 - Fixed some issues with the monthly challenge
 - Added CORS (needed for fetching APIs)
