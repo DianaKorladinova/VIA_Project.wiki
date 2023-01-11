@@ -2,6 +2,10 @@
 
 ## A monthly challenge reading app
 
+### Important links
+[Readathon App](https://diana.jware-virtual.com:8443/)\
+[Swagger Documentation](https://diana.jware-virtual.com:8443/swag)\
+
 ### Progress track
 
 #### Back-end steps:
