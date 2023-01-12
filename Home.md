@@ -4,7 +4,8 @@
 
 ### Important links
 [Readathon App](https://diana.jware-virtual.com:8443/)\
-[Swagger Documentation](https://diana.jware-virtual.com:8443/swag)
+[Swagger Documentation](https://diana.jware-virtual.com:8443/swag)\
+[Project Presentation](https://docs.google.com/presentation/d/11VfyG0gdeC3XqIzaGOgOt9HQYdpG6lF_jlAQPFEw0FA/edit?usp=sharing)
 
 ### Progress track
 
